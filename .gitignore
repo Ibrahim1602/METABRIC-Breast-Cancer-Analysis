@@ -1,0 +1,7 @@
+# Raw dataset
+brca_metabric_clinical_data.tsv
+data/
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
