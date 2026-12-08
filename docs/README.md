@@ -2,7 +2,7 @@
 
 This is a data analytics project created using the METABRIC clinical dataset. I built a Bronze–Silver–Gold pipeline in Databricks with PySpark, then I connected the Gold table to Looker Studio to create an interactive dashboard.
 
-![[Pasted image 20261208142351.png]]
+
 ## Dashboard
 
 The dashboard has three pages:
